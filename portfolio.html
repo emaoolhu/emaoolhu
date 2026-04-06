@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+
+  <title>胡芳宜 HUMEE - 個人作品集</title>
+  <meta content="胡芳宜 (HUMEE) 的個人作品集，遊戲開發、UI/UX、設計網頁設計與專案經驗。" name="description">
+  <meta content="胡芳宜, HUMEE, 作品集, 網頁設計, 遊戲開發, Resume" name="keywords">
+
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i" rel="stylesheet">
+
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <link href="assets/css/style.css" rel="stylesheet">
+
+  <style>
+    /* ── 分類選單：固定在頂部，緊貼 Header 下方 ── */
+    .portfolio-filters-wrapper {
+      position: sticky;
+      top: 72px;            /* header 高度約 72px，可微調 */
+      z-index: 996;
+      background: #e9e8e6; /* 和 header 同色 */
+      padding: 10px 0;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.07);
+    }
+
+    /* 取消 style.css 裡對 #portfolio-flters 的 sticky 設定，改由外層 wrapper 控制 */
+    #portfolio-flters {
+      position: static !important;
+      background: transparent !important;
+      box-shadow: none !important;
+      padding: 0 !important;
+      margin-bottom: 0 !important;
+      border: none !important;
+    }
+
+    /* ── Footer：改成和 Header 同色 ── */
+    #footer {
+      background: #e9e8e6 !important;
+      color: #222222 !important;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ======= Header ======= -->
+  <header id="header" class="fixed-top">
+    <div class="container-fluid d-flex justify-content-between align-items-center">
+      <h1 class="logo me-auto me-lg-0"><a href="index.html">胡芳宜</a></h1>
+      <nav id="navbar" class="navbar order-last order-lg-0">
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="portfolio.html" class="active">Portfolio</a></li>
+        </ul>
+        <i class="bi bi-list mobile-nav-toggle"></i>
+      </nav>
+    </div>
+  </header>
+  <!-- End Header -->
+
+  <main id="main">
+
+    <!-- ======= Portfolio Section ======= -->
+    <section id="portfolio" class="portfolio">
+      <div class="container" data-aos="fade-up">
+
+        <div class="section-title">
+          <h2>個人作品集</h2>
+        </div>
+
+      </div>
+
+      <!-- 分類選單：獨立包一層 wrapper，讓它可以 sticky -->
+      <div class="portfolio-filters-wrapper">
+        <div class="container">
+          <div class="row">
+            <div class="col-lg-12 d-flex justify-content-center">
+              <ul id="portfolio-flters">
+                <li data-filter=".filter-dm" class="filter-active">平面設計</li>
+                <li data-filter=".filter-web">網頁設計</li>
+                <li data-filter=".filter-ui">UI/UX</li>
+                <li data-filter=".filter-mv">MV剪輯</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="row portfolio-container" id="portfolio-grid" data-aos="fade-up" data-aos-delay="200">
+        </div>
+      </div>
+
+    </section>
+    <!-- End Portfolio Section -->
+
+  </main><!-- End #main -->
+
+  <!-- ======= Footer ======= -->
+  <footer id="footer">
+    <div class="container text-center">
+      <div class="copyright">
+        &copy; Copyright <strong><span>HuMee</span></strong>. All Rights Reserved
+      </div>
+      <div class="credits">
+        <strong>Email:</strong> huhu817@gmail.com &nbsp;&nbsp;&nbsp; <strong>Phone:</strong> 0988 244 928
+      </div>
+    </div>
+  </footer>
+  <!-- End Footer -->
+
+  <div id="preloader"></div>
+  <a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/purecounter/purecounter.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <!-- Template Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+</body>
+</html>
